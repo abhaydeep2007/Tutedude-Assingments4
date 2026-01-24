@@ -14,7 +14,7 @@ This repository contains the solution for Module 5, Assignment 4. It consists of
 Ensure a file named `sample.txt` exists in the same directory to see the content, or remove it to test the error handling.
 
 
-2. task2.py - Write and Append Data to a File
+### 2. task2.py - Write and Append Data to a File
 
 Functionality:
 • Prompts the user to enter text and writes it to a file named output.txt (overwriting existing content).
