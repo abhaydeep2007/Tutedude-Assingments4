@@ -1,0 +1,21 @@
+def read_file_content():
+    filename = "sample.txt"
+    try:
+        # 1. Open and read the text file
+        with open(filename, 'r') as file:
+            print("Reading file content:")
+            lines = file.readlines()
+            
+            # 2. Print content line by line
+            # Using enumerate to match the expected output format shown in the source images
+            for i, line in enumerate(lines, start=1):
+                print(f"Line {i}: {line.strip()}")
+                
+    # 3. Handle errors gracefully if the file does not exist
+    except FileNotFoundError:
+        print(f"Error: The file '{filename}' was not found.")
+    except Exception as e:
+        print(f"An unexpected error occurred: {e}")
+
+if __name__ == "__main__":
+    read_file_content()
